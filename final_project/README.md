@@ -154,8 +154,4 @@ These limitations mean the results should not be interpreted as direct evidence 
 
 **Tools:** Python, pandas, matplotlib, and Google Colab.
 
-## Ethics and AI Use
-
-This project uses publicly available FEMA disaster declaration data and does not require personally identifiable information.
-
 I used Microsoft Copilot to assist with Python syntax and troubleshooting.
