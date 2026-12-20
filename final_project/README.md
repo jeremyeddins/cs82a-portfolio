@@ -153,5 +153,3 @@ These limitations mean the results should not be interpreted as direct evidence 
 4. Review the cleaning steps, statistical results, charts, and interpretations.
 
 **Tools:** Python, pandas, matplotlib, and Google Colab.
-
-I used Microsoft Copilot to assist with Python syntax and troubleshooting.
