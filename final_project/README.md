@@ -68,6 +68,8 @@ This helped identify differences between overall declaration activity and major 
 
 ### Finding 1: Annual Declaration Trends
 
+![Annual FEMA Disaster Declarations (2005–2025)](Final%20Project%20-%20Annual%20FEMA%20Disaster%20Declarations%20%282005-2025%29.png)
+
 Federal disaster declarations fluctuated considerably between 2005 and 2025.
 
 The two largest spikes occurred in:
@@ -90,6 +92,8 @@ This demonstrates how different types of emergencies can influence annual declar
 
 ### Finding 3: Most Common Disaster Types
 
+![Top 10 FEMA Declaration Types](Final%20Project%20-%20Top%2010%20FEMA%20declaration%20Types.png)
+
 The most common FEMA declaration categories were:
 
 1. Fire: 1,116
@@ -104,6 +108,13 @@ This distinction is important because Fire Management Assistance declarations fo
 
 ### Finding 4: Geographic Distribution
 
+#### Chart 3: All FEMA Disaster Declarations
+
+![Top 15 States by All FEMA Declarations](Final%20Project%20-%20Top%2015%20States%20by%20FEMA%20Disaster%20declarations.png)
+
+#### Chart 4: Major Disaster Declarations Only
+
+![Top 15 States by Major Disaster Declarations](Final%20Project%20-%20Top%2015%20States%20by%20Major%20Disaster%20Declarations.png)
 California had the most declarations overall:
 
 - California: 266
